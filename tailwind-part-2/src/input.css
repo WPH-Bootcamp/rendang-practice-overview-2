@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .ucup-15 {
+    transform: rotate(15deg);
+  }
+
+  .container-body {
+    @apply h-screen flex justify-center items-center;
+    color: red;
+  }
+}
